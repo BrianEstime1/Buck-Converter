@@ -6,9 +6,10 @@ A 2-layer synchronous buck converter PCB designed in KiCad 9. Manufactured via J
 
 ## Board Preview
 
-| Top | Bottom |
-|-----|--------|
-| ![Top](images/board_top.png) | ![Bottom](images/board_bottom.png) |
+<img width="904" height="806" alt="Screenshot from 2026-06-09 14-32-46" src="https://github.com/user-attachments/assets/44d23414-42b1-448f-b2d4-7a1f1ced6971" />
+<img width="974" height="568" alt="IMG_2635" src="https://github.com/user-attachments/assets/93b8e6c5-da63-418c-a86e-a6f6f7153b00" />
+<img width="863" height="531" alt="IMG_2633" src="https://github.com/user-attachments/assets/9b01cb05-e32d-4995-af9f-09cc6ef714c3" />
+
 
 ---
 
